@@ -1,0 +1,13 @@
+[
+  {
+    "header": "time"
+  },
+  {
+    "header": "GPU Core",
+    "unit": "°C"
+  },
+  {
+    "header": "GPU Core",
+    "unit": "%"
+  }
+]
